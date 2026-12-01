@@ -59,7 +59,6 @@ and fixed tutorial and community links.
 
 **Hack the Rails** · team NightFlow · Brussels, November 2026\
 Winners of the Aikido Cybersecurity prize and one of two teams chosen by European Sleeper.
-on European night trains.
 
 ## Elsewhere
 
