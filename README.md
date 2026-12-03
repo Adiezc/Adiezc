@@ -1,7 +1,7 @@
 # Adrian Diez Cuadrado
 
 Founder and Project Lead of [Neo Institute Europa](https://neoinstituteeuropa.org). Policy analyst and researcher
-with a project management background. I also build open-source tools with AI coding agents.
+with a project management background.
 
 **My website: [adriandiezcuadrado.com](https://adriandiezcuadrado.com)**
 
