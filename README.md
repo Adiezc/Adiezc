@@ -18,24 +18,25 @@ full. Astro, WebGL and Cloudflare Workers.
 **[Agentic Grove](https://github.com/Adiezc/agentic-grove)** · [download for Mac](https://github.com/Adiezc/agentic-grove/releases/latest)\
 A calm desktop cockpit for AI agents. Your projects stand as runestones, your agents live in a
 world tree and amber light means something needs you. TypeScript, Electron and Three.js; runs
-locally, no telemetry, open to contributors.
+locally, no telemetry, source-available (free for non-commercial use), open to contributors.
 
 **[How the European Parliament votes on China](https://github.com/Adiezc/ep-china-votes)**\
 Every roll-call vote on China, Hong Kong and Taiwan since 2019: 179 votes, 126,672 MEP votes.
+Support for Beijing-critical resolutions fell from 89.2% to 83.2%, mostly because seats moved between groups.
 The Parliament's China consensus did not soften after the 2024 election. It was outvoted.
 Python, with a thirteen-slide briefing.
 
 **[Questless](https://github.com/Adiezc/questless)**\
 An engine where MMO quests come from a simulated economy, and every quest can prove why it exists.
-Plus an open blueprint for the next generation of MMOs: Courts, elections, diplomacy, fair
+Plus an open blueprint for the next generation of MMOs: courts, elections, diplomacy, fair
 automation instead of bots and real-world skills taught through play. Python, MIT, open to
 contributors.
 
-**[Anthill](https://github.com/Adiezc/ANThill-Sim)** · [try it live](https://adiezc.github.io/ANThill-Sim/)\
+**[Anthill](https://github.com/Adiezc/ANThill-Sim)** · [try it live](https://adiezc.github.io/ANThill-Sim/) · [DOI](https://doi.org/10.5281/zenodo.22819793)\
 An agent-based simulation of a Florida harvester ant colony, built from the published science.
 Every number in the model says which study it came from. TypeScript, runs in the browser.
 
-**[Raid the Watchtower](https://github.com/Adiezc/raid-the-watchtower)** · [v1.0.0 release](https://github.com/Adiezc/raid-the-watchtower/releases/tag/v1.0.0)\
+**[Raid the Watchtower](https://github.com/Adiezc/raid-the-watchtower)** · [latest release](https://github.com/Adiezc/raid-the-watchtower/releases/latest)\
 An AI red/blue agent swarm, directed by a human, that studies six security threats
 (BOLA, phishing, trojans, worms, DDoS, prompt injection) inside a fictional story.
 Runnable local lab, Python standard library, all data synthetic.
