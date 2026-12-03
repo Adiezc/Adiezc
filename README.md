@@ -62,6 +62,7 @@ Winners of the Aikido Cybersecurity prize and one of two teams chosen by Europea
 
 ## Elsewhere
 
+[adriandiezcuadrado.com](https://adriandiezcuadrado.com) ·
 [LinkedIn](https://www.linkedin.com/in/adriandiez10/) ·
 [Neo Institute Europa](https://neoinstituteeuropa.org) ·
 [ORCID](https://orcid.org/0009-0003-7051-3055)
