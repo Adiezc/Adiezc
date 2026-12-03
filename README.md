@@ -10,10 +10,7 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/adriandie
 ## Projects
 
 **[adriandiezcuadrado.com](https://adriandiezcuadrado.com)**\
-My personal website: a concrete wall at night over black water, rendered in Blender,
-with six lit niches as the menu and koi swimming under the surface. Every room is also
-a plain, fast page that search engines, AI assistants and screen readers can read in
-full. Astro, WebGL and Cloudflare Workers.
+My personal website.
 
 **[Agentic Grove](https://github.com/Adiezc/agentic-grove)** · [download for Mac](https://github.com/Adiezc/agentic-grove/releases/latest)\
 A calm desktop cockpit for AI agents. Your projects stand as runestones, your agents live in a
