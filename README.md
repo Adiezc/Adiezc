@@ -72,3 +72,10 @@ Winners of the Aikido Cybersecurity prize and one of two teams chosen by Europea
 [LinkedIn](https://www.linkedin.com/in/adriandiez10/) ·
 [Neo Institute Europa](https://neoinstituteeuropa.org) ·
 [ORCID](https://orcid.org/0009-0003-7051-3055)
+
+## Agent Skills
+
+**[Cinematic Minimal Shorts](https://github.com/Adiezc/cinematic-minimal-shorts)**\
+An AI skill that edits raw talking-head clips into calm, cinematic short-form videos with
+classical paintings, blue line animations and two-font captions. Works with Claude, ChatGPT,
+Codex, Cursor and Gemini, and includes a ready Remotion scene library.
