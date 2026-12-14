@@ -9,13 +9,13 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/adriandie
 
 ## Projects
 
-**[adriandiezcuadrado.com](https://adriandiezcuadrado.com)**\
-My personal website.
+### Policy and research
 
-**[Agentic Grove](https://github.com/Adiezc/agentic-grove)** · [download for Mac](https://github.com/Adiezc/agentic-grove/releases/latest)\
-A calm desktop cockpit for AI agents. Your projects stand as runestones, your agents live in a
-world tree and amber light means something needs you. TypeScript, Electron and Three.js; runs
-locally, no telemetry, source-available (free for non-commercial use), open to contributors.
+**[A Future Worth Inheriting](https://neoinstituteeuropa.org/2026/11/22/a-future-worth-inheriting/)**\
+A white paper on youth representation in EU policymaking by Neo Institute Europa, SpeakEU and Euro Prospects
+(November 2026). Initiated and led as lead editor and project coordinator. Mentioned in
+[El País](https://elpais.com/america/iberoamerica-democracia/2026-12-08/la-generacion-revolucionaria-del-siglo-xxi.html).
+Discussed with the European Commission; to be presented at the European Parliament in January 2027.
 
 **[How the European Parliament votes on China](https://github.com/Adiezc/ep-china-votes)**\
 Every roll-call vote on China, Hong Kong and Taiwan since 2019: 179 votes, 126,672 MEP votes.
@@ -23,20 +23,48 @@ Support for Beijing-critical resolutions fell from 89.2% to 83.2%, mostly becaus
 The Parliament's China consensus did not soften after the 2024 election. It was outvoted.
 Python, with a thirteen-slide briefing.
 
+### Simulations
+
+**[Anthill](https://github.com/Adiezc/ANThill-Sim)** · [try it live](https://adiezc.github.io/ANThill-Sim/) · [DOI](https://doi.org/10.5281/zenodo.22819793)\
+An agent-based simulation of a Florida harvester ant colony, built from the published science.
+Every number in the model says which study it came from. TypeScript, runs in the browser.
+
 **[Questless](https://github.com/Adiezc/questless)**\
 An engine where MMO quests come from a simulated economy, and every quest can prove why it exists.
 Plus an open blueprint for the next generation of MMOs: courts, elections, diplomacy, fair
 automation instead of bots and real-world skills taught through play. Python, MIT, open to
 contributors.
 
-**[Anthill](https://github.com/Adiezc/ANThill-Sim)** · [try it live](https://adiezc.github.io/ANThill-Sim/) · [DOI](https://doi.org/10.5281/zenodo.22819793)\
-An agent-based simulation of a Florida harvester ant colony, built from the published science.
-Every number in the model says which study it came from. TypeScript, runs in the browser.
+### AI tools
+
+**[Agentic Grove](https://github.com/Adiezc/agentic-grove)** · [download for Mac](https://github.com/Adiezc/agentic-grove/releases/latest)\
+A calm desktop cockpit for AI agents. Your projects stand as runestones, your agents live in a
+world tree and amber light means something needs you. TypeScript, Electron and Three.js; runs
+locally, no telemetry, source-available (free for non-commercial use), open to contributors.
 
 **[Raid the Watchtower](https://github.com/Adiezc/raid-the-watchtower)** · [latest release](https://github.com/Adiezc/raid-the-watchtower/releases/latest)\
 An AI red/blue agent swarm, directed by a human, that studies six security threats
 (BOLA, phishing, trojans, worms, DDoS, prompt injection) inside a fictional story.
 Runnable local lab, Python standard library, all data synthetic.
+
+### Agent skills
+
+**[Cinematic Minimal Shorts](https://github.com/Adiezc/cinematic-minimal-shorts)**\
+An AI skill that edits raw talking-head clips into calm, cinematic short-form videos with
+classical paintings, blue line animations and two-font captions. Works with Claude, ChatGPT,
+Codex, Cursor and Gemini, and includes a ready Remotion scene library.
+
+## Teaching
+
+**[Connected Worlds: Why International Relations Matters](https://www.udemy.com/course/connected-worlds-why-international-relations-matters/?referralCode=69CBAA36E3398722E988)**\
+An online course on Udemy, free for those who cannot afford it. Researched, scripted, recorded and edited.
+
+## Hackathons
+
+**Hack the Rails** · team NightFlow · Brussels, November 2026\
+Winners of the Aikido Cybersecurity prize and one of two teams chosen by European Sleeper.
+
+## Smaller things
 
 **[Crab Farm](https://github.com/Adiezc/crab-farm)**\
 A pixel farm in a side pane of Claude Code. Every step Claude works on gets its own
@@ -60,18 +88,6 @@ open-source real-time strategy game, applying a maintainer's review suggestion.
 **[pyOpenSci Python Packaging Guide](https://github.com/pyOpenSci/python-package-guide)** · [merged contribution](https://github.com/pyOpenSci/python-package-guide/pull/822)\
 Completed and reviewed the Spanish landing-page translation, corrected outdated wording
 and fixed tutorial and community links.
-
-## Hackathons
-
-**Hack the Rails** · team NightFlow · Brussels, November 2026\
-Winners of the Aikido Cybersecurity prize and one of two teams chosen by European Sleeper.
-
-## Agent Skills
-
-**[Cinematic Minimal Shorts](https://github.com/Adiezc/cinematic-minimal-shorts)**\
-An AI skill that edits raw talking-head clips into calm, cinematic short-form videos with
-classical paintings, blue line animations and two-font captions. Works with Claude, ChatGPT,
-Codex, Cursor and Gemini, and includes a ready Remotion scene library.
 
 ## Elsewhere
 
