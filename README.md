@@ -1,81 +1,50 @@
 # Adrian Diez Cuadrado
 
-Founder and Project Lead of [Neo Institute Europa](https://neoinstituteeuropa.org). Policy analyst and researcher
-with a project management background.
+I work across go-to-market, policy and research. I also build open tools: data analyses, simulations
+and software for working with AI agents.
+GTM Analyst at Prismos and founder of [Neo Institute Europa](https://neoinstituteeuropa.org).
 
-**My website: [adriandiezcuadrado.com](https://adriandiezcuadrado.com)**
+[Website](https://adriandiezcuadrado.com) · [LinkedIn](https://www.linkedin.com/in/adriandiez10/) · [ORCID](https://orcid.org/0009-0003-7051-3055)
 
-The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/adriandiez10/).
+## AI agent tools
 
-## Projects
+**[Agentic Grove](https://github.com/Adiezc/agentic-grove)** · open to contributors · [download for Mac](https://github.com/Adiezc/agentic-grove/releases/latest)\
+A calm desktop cockpit that shows all your AI agents at once and lights up amber when one needs you.
+Runs locally, no telemetry. TypeScript, free for non-commercial use.
 
-**[adriandiezcuadrado.com](https://adriandiezcuadrado.com)**\
-My personal website.
-
-**[Agentic Grove](https://github.com/Adiezc/agentic-grove)** · [download for Mac](https://github.com/Adiezc/agentic-grove/releases/latest)\
-A calm desktop cockpit for AI agents. Your projects stand as runestones, your agents live in a
-world tree and amber light means something needs you. TypeScript, Electron and Three.js; runs
-locally, no telemetry, source-available (free for non-commercial use), open to contributors.
-
-**[How the European Parliament votes on China](https://github.com/Adiezc/ep-china-votes)**\
-Every roll-call vote on China, Hong Kong and Taiwan since 2019: 179 votes, 126,672 MEP votes.
-Support for Beijing-critical resolutions fell from 89.2% to 83.2%, mostly because seats moved between groups.
-The Parliament's China consensus did not soften after the 2024 election. It was outvoted.
-Python, with a thirteen-slide briefing.
-
-**[Questless](https://github.com/Adiezc/questless)**\
-An engine where MMO quests come from a simulated economy, and every quest can prove why it exists.
-Plus an open blueprint for the next generation of MMOs: courts, elections, diplomacy, fair
-automation instead of bots and real-world skills taught through play. Python, MIT, open to
-contributors.
-
-**[Anthill](https://github.com/Adiezc/ANThill-Sim)** · [try it live](https://adiezc.github.io/ANThill-Sim/) · [DOI](https://doi.org/10.5281/zenodo.22819793)\
-An agent-based simulation of a Florida harvester ant colony, built from the published science.
-Every number in the model says which study it came from. TypeScript, runs in the browser.
-
-**[Raid the Watchtower](https://github.com/Adiezc/raid-the-watchtower)** · [latest release](https://github.com/Adiezc/raid-the-watchtower/releases/latest)\
-An AI red/blue agent swarm, directed by a human, that studies six security threats
-(BOLA, phishing, trojans, worms, DDoS, prompt injection) inside a fictional story.
-Runnable local lab, Python standard library, all data synthetic.
+**[Raid the Watchtower](https://github.com/Adiezc/raid-the-watchtower)** · finished\
+A red and blue team of AI agents, directed by a human, studies six security threats using synthetic data. Python, MIT.
 
 **[Crab Farm](https://github.com/Adiezc/crab-farm)**\
-A pixel farm in a side pane of Claude Code. Every step Claude works on gets its own
-crab-Claude on its own plot, and its subagents are the mini helpers. Art from [clodfarm](https://github.com/matank001/clodfarm);
-TypeScript, MIT, no model calls.
+A pixel farm beside Claude Code, where each step of the work gets its own crab. TypeScript, MIT.
+Art from [clodfarm](https://github.com/matank001/clodfarm).
 
-## Contributions
+**[Cinematic Minimal Shorts](https://github.com/Adiezc/cinematic-minimal-shorts)**\
+A skill that teaches AI assistants to edit talking-head clips into calm, cinematic short videos. MIT.
 
-**[Odysseus](https://github.com/odysseus-dev/odysseus)** · [merged contribution](https://github.com/odysseus-dev/odysseus/pull/6513)\
-Made the animated themes smoother and lighter in this self-hosted AI workspace, so
-the background effects keep a steady pace on any screen and use less processing power.
+## Policy and research
 
-**[Bot Crossing](https://github.com/Station-Sciences/bot-crossing)** · [merged contribution](https://github.com/Station-Sciences/bot-crossing/pull/93)\
-Stopped old errors from keeping a bot stuck on red status forever in this open-source
-colony of coding-agent threads, so an errored thread falls asleep after three quiet days.
+**[How the European Parliament votes on China](https://github.com/Adiezc/ep-china-votes)** · finished\
+All 179 roll-call votes on China, Hong Kong and Taiwan since 2019. Support for Beijing-critical resolutions
+fell from 89.2% to 83.2% after the 2024 election, mostly because seats moved between groups. Python.
 
-**[Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason)** · [merged contribution](https://github.com/beyond-all-reason/Beyond-All-Reason/pull/9643)\
-Clarified the Windows and Linux development-copy paths in the quick start guide of this
-open-source real-time strategy game, applying a maintainer's review suggestion.
+**[Anthill](https://github.com/Adiezc/ANThill-Sim)** · finished · [try it live](https://adiezc.github.io/ANThill-Sim/) · [DOI](https://doi.org/10.5281/zenodo.22819793)\
+A harvester ant colony simulated from the published science, with a source for every number.
+Revised after comments from researchers who work on the species. TypeScript.
 
-**[pyOpenSci Python Packaging Guide](https://github.com/pyOpenSci/python-package-guide)** · [merged contribution](https://github.com/pyOpenSci/python-package-guide/pull/822)\
-Completed and reviewed the Spanish landing-page translation, corrected outdated wording
-and fixed tutorial and community links.
+## Simulation and games
+
+**[Questless](https://github.com/Adiezc/questless)** · open to contributors\
+A game engine where quests come from a simulated economy and each one can prove why it exists.
+12 merged pull requests from 5 outside contributors so far. Python, MIT.
+
+## Open-source contributions
+
+- **[Odysseus](https://github.com/odysseus-dev/odysseus)**, a self-hosted AI workspace: [made its animated themes smoother and lighter](https://github.com/odysseus-dev/odysseus/pull/6513).
+- **[Bot Crossing](https://github.com/Station-Sciences/bot-crossing)**, a colony of coding agents: [stopped old errors from keeping a bot stuck on red](https://github.com/Station-Sciences/bot-crossing/pull/93).
+- **[pyOpenSci Python Packaging Guide](https://github.com/pyOpenSci/python-package-guide)**: [completed and reviewed the Spanish landing page](https://github.com/pyOpenSci/python-package-guide/pull/822).
 
 ## Hackathons
 
 **Hack the Rails** · team NightFlow · Brussels, November 2026\
 Winners of the Aikido Cybersecurity prize and one of two teams chosen by European Sleeper.
-
-## Agent Skills
-
-**[Cinematic Minimal Shorts](https://github.com/Adiezc/cinematic-minimal-shorts)**\
-An AI skill that edits raw talking-head clips into calm, cinematic short-form videos with
-classical paintings, blue line animations and two-font captions. Works with Claude, ChatGPT,
-Codex, Cursor and Gemini, and includes a ready Remotion scene library.
-
-## Elsewhere
-
-[adriandiezcuadrado.com](https://adriandiezcuadrado.com) ·
-[LinkedIn](https://www.linkedin.com/in/adriandiez10/) ·
-[Neo Institute Europa](https://neoinstituteeuropa.org) ·
-[ORCID](https://orcid.org/0009-0003-7051-3055)
